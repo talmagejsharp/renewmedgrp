@@ -1,0 +1,91 @@
+// Slug, name, title, profile, optional portrait. Preserve the original URL casing.
+export const team = [
+  [
+    "darin-rentz",
+    "Dr. Darin Rentz",
+    "Founder & CEO",
+    "Dr. Rentz is a board-certified anesthesiologist who has served as a national medical director and advised hospital systems. He began practicing in Denver in 2006. His work spans cardiac anesthesia, trauma, orthopedics and community hospitals. He founded his physician services company in 2018.",
+  ],
+  [
+    "eric-kennedy",
+    "Eric Kennedy",
+    "President",
+    "Eric oversees hospital partnerships, contracts and operations. He spent more than 20 years practicing corporate law, advising healthcare businesses on transactions, disputes and regulation. He has helped Renew expand its radiology services.",
+  ],
+  [
+    "sheri-ryan",
+    "Sheri Ryan",
+    "Chief Administrative Officer",
+    "Sheri brings over three decades of business experience to Renew. She designs administrative processes around the strengths of the people who use them.",
+  ],
+  [
+    "connor-ryan",
+    "Connor Ryan",
+    "Chief Operating Officer",
+    "Connor works with clinicians and hospital administrators on credentialing, software integration and billing. He studied healthcare management and business administration.",
+  ],
+  [
+    "kaleb-schnepf",
+    "Kaleb Schnepf",
+    "Chief Growth Officer",
+    "Kaleb develops partnerships across Renew’s specialties. He works with hospital leaders to match clinical coverage to their facilities and budgets.",
+  ],
+  [
+    "dr-brandon-jensen",
+    "Dr. Brandon Jensen",
+    "Chief Clinical Officer, Hospital-Based Services",
+    "Dr. Jensen is an internist with board certification in internal medicine. He has cared for patients in outpatient practices, community hospitals and skilled nursing facilities. He uses performance measures to guide clinical decisions and improve care.",
+    "brandon-jensen.jpg",
+  ],
+  [
+    "dr-lauren-jones",
+    "Dr. Lauren Jones",
+    "Chief of Clinical Development",
+    "Dr. Jones completed her anesthesiology residency at Duke University Medical Center. Her experience includes serving as a Navy flight surgeon and leading national anesthesia operations at HCA Healthcare. She supports the development of Renew’s anesthesia programs.",
+  ],
+  [
+    "david-king",
+    "David King",
+    "Chief of Clinical Operations",
+    "A board-certified anesthesiologist, David has led anesthesia and clinical teams for more than a decade. His work focuses on clinical quality and how teams coordinate patient care.",
+  ],
+  ["steele-blue", "Steele Blue", "Executive VP Recruiting"],
+  [
+    "Tony-Christopulos",
+    "Tony Christopulos",
+    "Vice President of Finance",
+    "Tony manages forecasting, contract analysis and financial planning. He previously worked on capital investments at PepsiCo and studied finance at the Marriott School of Business at BYU.",
+  ],
+  [
+    "shawna-schnepf",
+    "Shawna Schnepf",
+    "Payroll Manager",
+    "Shawna manages payroll records, coordinates payments and answers questions from providers. She brings 37 years of experience in office management and paralegal work.",
+  ],
+  [
+    "kenedi-schnepf",
+    "Kenedi Schnepf",
+    "Vice President of Business Development",
+    "Kenedi works with prospective hospital partners to develop financial plans and staffing models that fit their needs.",
+  ],
+  ["Durant-Jensen", "Durant Jensen", "Credentialing Program Manager"],
+  [
+    "bitner-workman",
+    "Bitner Workman",
+    "Practice Manager",
+    "Bitner oversees operations for anesthesia and radiology practices. He coordinates scheduling, onboarding and credentialing with hospital leaders.",
+  ],
+  [
+    "jackson-kennedy",
+    "Jackson Kennedy",
+    "Practice Manager",
+    "Jackson supports local hospital leadership and coordinates day-to-day operations with executives and clinicians across the programs he manages.",
+  ],
+  [
+    "brooke-steadman",
+    "Brooke Steadman",
+    "Recruiter",
+    "Brooke recruits physicians and CRNAs for Renew. Originally from Utah, she studied engineering at Utah Valley University.",
+    "brooke-steadman.jpg",
+  ],
+];
